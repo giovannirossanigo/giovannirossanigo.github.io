@@ -22,8 +22,8 @@ main:
   #- title: "Blog Posts"
   #  url: https://giovannirossanigo.github.io/year-archive/
     
-  - title: "CV"
-    url: https://giovannirossanigo.github.io/cv/
+  - title: "About"
+    url: https://giovannirossanigo.github.io/about/
     
   # - title: "CV"
   #   url: /cv-json/

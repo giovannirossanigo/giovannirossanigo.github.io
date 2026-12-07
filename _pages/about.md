@@ -2,9 +2,6 @@
 permalink: /
 title: ""
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 ---
 # Giovanni Rossanigo
 I am a PhD student in mathematics at the Universität Regensburg, working under the supervision of [Prof. Dr. Denis-Charles Cisinski](https://cisinski.app.uni-regensburg.de). I am interested in higher category theory and its applications to algebraic geometry.
