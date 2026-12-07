@@ -2,6 +2,6 @@
 title: "Acyclic maps and the +-construction"
 collection: publications
 category: books
-with: "Bertizzolo and Raptis"
+with: "G. Bertizzolo and G. Raptis"
 status: "In progress"
 ---
