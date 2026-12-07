@@ -17,6 +17,10 @@ You can also find my articles on [my Google Scholar profile]({{ site.author.goog
   | sort: "date"
   | reverse -%}
 
+{%- assign books = site.publications
+  | where: "category", "books"
+  | sort: "title" -%}
+
 {%- assign notes = site.publications
   | where: "category", "notes"
   | sort: "date"
@@ -26,6 +30,15 @@ You can also find my articles on [my Google Scholar profile]({{ site.author.goog
   <h2 class="archive__subtitle pubsection">Publications and preprints</h2>
   <ul class="publist publist-articles">
     {% for post in articles %}
+      {% include pub-hoyois.html %}
+    {% endfor %}
+  </ul>
+{%- endif -%}
+
+{%- if books.size > 0 -%}
+  <h2 class="archive__subtitle pubsection">Books</h2>
+  <ul class="publist publist-articles">
+    {% for post in books %}
       {% include pub-hoyois.html %}
     {% endfor %}
   </ul>

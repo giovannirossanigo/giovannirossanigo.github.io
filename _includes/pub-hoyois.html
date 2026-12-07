@@ -5,6 +5,7 @@ Hoyois-ish (custom) per articoli:
 NOTA: niente virgola prima della data.
 {%- endcomment -%}
 
+{%- assign pdf_href = "" -%}
 {%- assign pdf_url = post.paperurl -%}
 {%- if pdf_url and pdf_url != "" and pdf_url contains "://" -%}
   {%- assign pdf_href = pdf_url -%}
@@ -29,7 +30,9 @@ NOTA: niente virgola prima della data.
     , <span class="pubwith">with {{ post.with }}</span>
   {%- endif -%}
 
-  {%- if has_date -%}
+  {%- if post.status and post.status != "" -%}
+    <span class="pubdate"> ({{ post.status }})</span>
+  {%- elsif has_date -%}
     <span class="pubdate"> ({{ post.date | date: "%B %Y" }})</span>
   {%- endif -%}
 
