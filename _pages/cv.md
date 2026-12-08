@@ -22,14 +22,12 @@ I am a PhD student in mathematics at the Universität Regensburg, working under 
 
 <h2 class="archive__subtitle pubsection" id="for-students">For students</h2>
 
-If you are interested in a reading project or in exploring a mathematical topic with me, please [get in touch](mailto:{{ site.author.email }}).
+If you are interested in a reading project or in exploring a mathematical topic with me, please [get in touch](mailto:{{ site.author.email }}). Here is a selection of possible [topics](/files/topics.pdf).
 
-I will add some advice for students and a selection of possible topics here.
-
-<!-- Add the student note PDF and project topics when ready. -->
+<!-- Upload the topics PDF to /files/topics.pdf when ready. -->
 
 <h2 class="archive__subtitle pubsection" id="on-ai">On AI</h2>
 
-A note on my perspective on AI in mathematics will be available here.
+A [note](/files/ai.pdf) on my perspective on AI in mathematics.
 
-<!-- Add the AI note PDF when ready. -->
+<!-- Upload the AI note PDF to /files/ai.pdf when ready. -->
