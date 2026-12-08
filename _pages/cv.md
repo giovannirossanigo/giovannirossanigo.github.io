@@ -13,12 +13,6 @@ I am a PhD student in mathematics at the Universität Regensburg, working under 
 
 <h2 class="archive__subtitle pubsection" id="cv">CV</h2>
 
-<h3 class="cvsection" id="education">Education</h3>
-
-- Master in Mathematics, Università degli Studi di Milano, September 2022 – April 2025
-- Erasmus+, Universität Regensburg, October 2023 – August 2024
-- Bachelor in Physics, Università degli Studi di Milano, September 2018 – October 2021
-
 <h3 class="cvsection" id="work-experience">Work experience</h3>
 
 - **December 2025 – Ongoing:** PhD Student  
